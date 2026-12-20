@@ -93,7 +93,7 @@ export function AboutParkLanding() {
             Знакомство с таксопарком «Армада»
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Подключаем к Яндекс Такси и Яндекс Доставке: прозрачные условия,
+            Подключаем к сервису такси и сервисе доставки: прозрачные условия,
             поддержка на каждом шаге и оформление удалённо по всей России.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

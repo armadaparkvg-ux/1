@@ -17,7 +17,7 @@ const STOPS: Record<string, Stop[]> = {
     },
     {
       href: "/delivery/",
-      title: "Яндекс Доставка",
+      title: "Сервис доставки",
       text: "Курьер отдельно от пассажирских заказов",
     },
   ],

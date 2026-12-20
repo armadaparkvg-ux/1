@@ -35,7 +35,7 @@ export function Faq({ previewCount, hideHeading = false }: FaqProps) {
             <SectionHeading
               id="faq-heading"
               eyebrow="FAQ"
-              title="Частые вопросы о подключении к Яндекс Такси"
+              title="Частые вопросы о подключении к сервису такси"
               description="Ответы про самозанятость, трудовой договор, лицензию ФГИС, доставку и оформление в таксопарке «Армада»."
             />
           </FadeIn>

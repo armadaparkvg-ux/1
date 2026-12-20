@@ -4,7 +4,7 @@
  */
 export function DeliveryHeroBanner({ className = "" }: { className?: string }) {
   const alt =
-    "Армада — партнёр Яндекс Доставки: курьер, легковой авто и грузовой фургон. Стань профессионалом вместе с нами";
+    "Армада — партнёр сервиса доставки: курьер, легковой авто и грузовой фургон. Стань профессионалом вместе с нами";
 
   return (
     <picture className={className}>
@@ -35,7 +35,7 @@ export function DeliveryHeroBanner({ className = "" }: { className?: string }) {
         src="/images/delivery-hero-banner.jpg"
         alt={alt}
         width={1536}
-        height={1024}
+        height={471}
         decoding="async"
         fetchPriority="high"
         className="mx-auto h-auto w-full max-w-full max-h-[min(58vw,420px)] object-contain sm:max-h-[min(52vw,560px)] lg:max-h-none"

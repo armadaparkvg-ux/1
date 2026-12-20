@@ -111,7 +111,7 @@ export function FleetGoClient() {
       <p className="text-lg text-foreground">
         {isLabor
           ? "Переходим к оформлению трудового договора…"
-          : "Переходим к авторегистрации Яндекс…"}
+          : "Переходим к авторегистрации…"}
       </p>
       <p className="text-sm text-muted-foreground">
         {manualUrl ? (

@@ -29,7 +29,7 @@ const MAIN = [
     href: "/taxi/",
     image: "/images/taxi-card.webp",
     icon: Car,
-    eyebrow: "Яндекс Такси",
+    eyebrow: "Сервис такси",
     title: "Такси",
     text: "Самозанятый и ИП от 1,9%. Классы Эконом–Элит, авторегистрация онлайн.",
     tone: "accent" as const,
@@ -40,7 +40,7 @@ const MAIN = [
     href: "/delivery/",
     image: "/images/delivery-card.webp",
     icon: Package,
-    eyebrow: "Яндекс Доставка",
+    eyebrow: "Сервис доставки",
     title: "Доставка",
     text: "Пеший, авто, мото и грузовой курьер — отдельные тарифы и формы.",
     tone: "emerald" as const,
@@ -79,7 +79,7 @@ export function HomeDestinations() {
               Выберите путь подключения
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Сначала направление: трудовой договор, Яндекс Такси, доставка или
+              Сначала направление: трудовой договор, сервис такси, доставка или
               лицензия ФГИС. Каждая карточка ведёт на свою посадочную.
             </p>
           </div>

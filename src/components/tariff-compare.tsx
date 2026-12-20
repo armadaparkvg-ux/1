@@ -57,7 +57,7 @@ export function TariffCompare() {
         <FadeIn delay={0.08} className="mt-10 overflow-x-auto">
           <table className="w-full min-w-[640px] border-collapse text-left text-sm">
             <caption className="sr-only">
-              Сравнение тарифов таксопарка Армада для Яндекс Такси
+              Сравнение тарифов таксопарка Армада для сервиса такси
             </caption>
             <thead>
               <tr className="border-b border-border">

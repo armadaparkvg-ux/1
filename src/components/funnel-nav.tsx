@@ -7,7 +7,7 @@ import { trackGoal } from "@/lib/metrika";
 const STEPS = [
   { href: "/o-parke/", label: "Парк" },
   { href: "/#directions", label: "Направление" },
-  { href: "/#yandex-tariffs", label: "Класс" },
+  { href: "/#taxi-tariffs", label: "Класс" },
   { href: "/#tariffs", label: "Оформление" },
   { href: "/#apply", label: "Заявка" },
 ] as const;
