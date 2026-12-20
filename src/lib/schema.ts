@@ -7,9 +7,9 @@ export type BreadcrumbItem = {
 };
 
 const SITE_PARTS = [
-  { path: "/taxi/", name: "Подключение к Яндекс Такси" },
+  { path: "/taxi/", name: "Подключение к сервису такси" },
   { path: "/trudovoj-dogovor/", name: "Трудовой договор" },
-  { path: "/delivery/", name: "Курьер Яндекс Доставка" },
+  { path: "/delivery/", name: "Курьер сервиса доставки" },
   { path: "/license/", name: "Лицензия такси ФГИС" },
   { path: "/goroda/", name: "Подключение по городам" },
   { path: "/faq/", name: "Частые вопросы" },
@@ -85,8 +85,8 @@ export function organizationJsonLd() {
     },
     sameAs: [CONTACTS.telegram, CONTACTS.max],
     knowsAbout: [
-      "Яндекс Такси",
-      "Яндекс Доставка",
+      "сервис такси",
+      "сервис доставки",
       "трудовой договор для водителей такси",
       "лицензия такси ФГИС",
     ],

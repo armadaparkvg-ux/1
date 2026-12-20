@@ -9,7 +9,7 @@ export const CONTACTS = {
   maxChannel: "https://max.ru/id235208280463_biz",
   /** Проверка авто в ФГИС Такси */
   fgisCheck: "https://sicmt.ru/fgis-taksi?type=car",
-  /** Классификатор авто по тарифам Яндекс Такси */
+  /** Классификатор авто по тарифам сервис такси */
   autoClassifier:
     "https://pro.yandex.ru/ru-ru/moskva/knowledge-base/taxi/tariffs/auto-list",
   hours: "8:00–21:00 Мск, ежедневно",
@@ -91,9 +91,9 @@ export const FOOTER_GROUPS = [
   {
     title: "Подключение",
     links: [
-      { href: "/taxi/", label: "Яндекс Такси" },
+      { href: "/taxi/", label: "Сервис такси" },
       { href: "/trudovoj-dogovor/", label: "Трудовой договор" },
-      { href: "/delivery/", label: "Яндекс Доставка" },
+      { href: "/delivery/", label: "сервис доставки" },
       { href: "/o-parke/", label: "О парке" },
     ],
   },
@@ -119,9 +119,9 @@ export const FOOTER_GROUPS = [
 
 export const FOOTER_LINKS = [
   { href: "/o-parke/", label: "О парке" },
-  { href: "/taxi/", label: "Подключение к Яндекс Такси" },
+  { href: "/taxi/", label: "Подключение к сервису такси" },
   { href: "/trudovoj-dogovor/", label: "Трудовой договор без самозанятости и ИП" },
-  { href: "/delivery/", label: "Курьеры Яндекс Доставка" },
+  { href: "/delivery/", label: "Курьеры сервиса доставки" },
   { href: "/license/", label: "Лицензия такси ФГИС" },
   { href: "/faq/", label: "Частые вопросы (FAQ)" },
   { href: "/goroda/", label: "Подключение по городам" },
@@ -148,9 +148,9 @@ export const SITE = {
   name: "Армада",
   fullName: "Таксопарк «Армада»",
   domain: "park-armada.ru",
-  title: "Подключение к Яндекс Такси и Доставке — таксопарк «Армада»",
+  title: "Подключение к сервису такси и Доставке — таксопарк «Армада»",
   description:
-    "Удалённо по России: Яндекс Такси от 1,9% и курьер Доставки через парк «Армада». Трудовой договор, ФГИС, своё авто, поддержка 8:00–21:00 Мск.",
+    "Удалённо по России: сервис такси от 1,9% и курьер Доставки через парк «Армада». Трудовой договор, ФГИС, своё авто, поддержка 8:00–21:00 Мск.",
   url: "https://park-armada.ru",
 } as const;
 

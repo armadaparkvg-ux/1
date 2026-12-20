@@ -141,7 +141,7 @@ export function LicenseLanding() {
               />
               <div className="mt-6 max-w-2xl space-y-4 text-sm leading-relaxed text-foreground/90 sm:text-base">
                 <p>
-                  Яндекс Про обычно запрашивает выписку ФГИС первым: без записи
+                  приложение заказов обычно запрашивает выписку ФГИС первым: без записи
                   автомобиля в реестре такси легальный контур не закрыт. Через
                   «Армаду» подачу ведём удалённо по России — офис не нужен.
                 </p>
@@ -164,7 +164,7 @@ export function LicenseLanding() {
                   </Link>
                   . Подключение к заказам — на{" "}
                   <Link href="/taxi/" className="text-accent hover:underline">
-                    странице Яндекс Такси
+                    странице сервис такси
                   </Link>
                   .
                 </p>
@@ -268,7 +268,7 @@ export function LicenseLanding() {
               </div>
               <p className="mt-6 text-sm">
                 <Link href="/taxi/" className="text-accent hover:underline">
-                  Сначала подключение к Яндекс Такси
+                  Сначала подключение к сервису такси
                 </Link>
               </p>
             </div>

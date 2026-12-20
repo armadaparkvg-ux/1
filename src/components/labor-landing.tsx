@@ -37,7 +37,7 @@ const AUDIENCE = [
   },
   {
     icon: AlertTriangle,
-    title: "В Яндекс Про «тип занятости не подтверждён»",
+    title: "В приложении заказов «тип занятости не подтверждён»",
     text: "Договор с парком подтверждает занятость. Это нужно, когда приложение пишет это сообщение и заказов становится меньше.",
   },
   {
@@ -81,7 +81,7 @@ const DOCS = [
   {
     icon: Phone,
     title: "Номер телефона",
-    text: "Тот, с которым будете работать в Яндекс Такси.",
+    text: "Тот, с которым будете работать в сервисе такси.",
   },
   {
     icon: ShieldCheck,
@@ -147,7 +147,7 @@ export function LaborLanding() {
             Таксопарк «Армада» · трудовой договор
           </p>
           <h1 className="mt-3 max-w-3xl font-display text-3xl font-semibold tracking-tight text-foreground text-balance sm:text-4xl lg:text-5xl">
-            Работа в Яндекс Такси без самозанятости и ИП
+            Работа в сервисе такси без самозанятости и ИП
           </h1>
           <p className="mt-4 max-w-2xl text-base text-muted-foreground sm:text-lg">
             Превысили лимит самозанятого и не хотите открывать ИП — оформите трудовой

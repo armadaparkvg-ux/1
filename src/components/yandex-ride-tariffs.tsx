@@ -37,14 +37,14 @@ const YANDEX_TARIFF_GROUPS = [
 export function YandexRideTariffs() {
   return (
     <section
-      id="yandex-tariffs"
+      id="taxi-tariffs"
       className="section-anchor relative py-12 sm:py-20 lg:py-24"
-      aria-labelledby="yandex-tariffs-heading"
+      aria-labelledby="taxi-tariffs-heading"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <FadeIn>
           <SectionHeading
-            id="yandex-tariffs-heading"
+            id="taxi-tariffs-heading"
             eyebrow="Шаг 3 · Классы заказов"
             title="От Эконома до доставки и курьера"
             description="Выберите класс работы. Для такси — проверьте авто в классификаторе, затем оформите тариф парка. Для доставки — перейдите на страницу курьеров."
@@ -113,7 +113,7 @@ export function YandexRideTariffs() {
             </Link>
           </Button>
           <p className="mt-3 text-center text-xs text-muted-foreground">
-            Официальный список моделей Яндекс Про · затем оформите тариф ниже
+            Официальный список моделей приложение заказов · затем оформите тариф ниже
           </p>
           <div className="mt-6 flex justify-center">
             <Button asChild variant="outline" size="lg">

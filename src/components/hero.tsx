@@ -57,7 +57,7 @@ export function Hero() {
             Таксопарк «Армада» · 7 лет · 3 800+ самозанятых
           </p>
           <h1 className="mt-3 font-display text-[1.7rem] font-semibold leading-tight tracking-tight text-foreground text-balance sm:mt-5 sm:text-4xl lg:text-5xl">
-            Подключение к Яндекс Такси и Доставке за 10–15 минут
+            Подключение к сервису такси и Доставке за 10–15 минут
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:mt-4 sm:text-base lg:text-lg">
             Комиссия от 1,9%. Самозанятый, ИП или трудовой договор. Удалённо по
