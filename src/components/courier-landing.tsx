@@ -35,7 +35,7 @@ const ICONS = {
 
 const RELATED_ARTICLES = [
   {
-    href: "/blog/rabota-kurerom-yandex-dohod/",
+    href: "/blog/rabota-kurerom-dohod/",
     title: "Работа курьером и доходы",
   },
   {
@@ -43,7 +43,7 @@ const RELATED_ARTICLES = [
     title: "Пеший, авто и грузовой",
   },
   {
-    href: "/blog/motokurer-yandex-dostavka/",
+    href: "/blog/motokurer-servisa-dostavki/",
     title: "Мотокурьер: кому подходит",
   },
   {

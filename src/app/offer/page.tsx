@@ -77,7 +77,7 @@ export default function OfferPage() {
       <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-border bg-surface-elevated/50 p-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-muted-foreground">
           Полный текст оферты размещён в публичном доступе на этом сайте.
-          Юридически значимый оригинал — PDF-файл.
+          PDF на этой странице совпадает с текстом ниже.
         </p>
         <Button asChild shine size="lg" className="shrink-0">
           <a href={OFFER_PDF_HREF} download target="_blank" rel="noopener noreferrer">
@@ -108,7 +108,7 @@ export default function OfferPage() {
           https://park-armada.ru{OFFER_PDF_HREF}
         </a>
         . Первоначальное размещение также доступно в системе EDGVR (ссылка в тексте
-        оферты). При расхождении приоритет у PDF-файла.
+        оферты).
       </p>
 
       <article

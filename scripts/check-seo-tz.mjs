@@ -93,7 +93,7 @@ if (!/"@type":"Organization"/.test(home) && !/"@type": "Organization"/.test(home
 }
 
 const articleHtml = fs.readFileSync(
-  path.join(OUT, "blog/kak-podklyuchitsya-k-yandex-taxi/index.html"),
+  path.join(OUT, "blog/kak-podklyuchitsya-k-servisu-taxi/index.html"),
   "utf8"
 );
 if (!/property="og:type" content="article"/.test(articleHtml)) {

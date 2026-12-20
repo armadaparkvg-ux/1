@@ -26,7 +26,7 @@ export const ROUTE_HINTS = {
     id: "taxi",
     why: "Сервис и парк берут комиссию отдельно. В приложении это две разные суммы.",
     title: "Комиссия парка и комиссия сервиса такси — в чём разница",
-    href: "/blog/komissiya-parka-i-yandex-taxi/",
+    href: "/blog/komissiya-parka-i-servisa-taxi/",
     points: [
       "Комиссия сервиса такси и комиссия парка — не одно и то же",
       "Самозанятый и ИП: комиссия парка от 1,9%",

@@ -182,26 +182,26 @@ const CITIES_SLIM: { slug: string; name: string; region: string }[] = [
 ];
 
 const ARTICLES_SLIM: { slug: string; title: string }[] = [
-  { slug: "kak-podklyuchitsya-k-yandex-taxi", title: "Как подключиться к сервису такси в 2026 году" },
+  { slug: "kak-podklyuchitsya-k-servisu-taxi", title: "Как подключиться к сервису такси в 2026 году" },
   { slug: "samozanyatyj-ip-trudovoj", title: "Самозанятый, ИП или трудовой договор — что выбрать" },
   { slug: "licenziya-fgis-cheklist", title: "Оформить лицензию такси ФГИС: чеклист документов" },
   { slug: "limit-npd-2-4-mln", title: "Лимит самозанятого 2,4 млн: что делать водителю" },
-  { slug: "rabota-kurerom-yandex-dohod", title: "Работа курьером сервиса доставки: сколько можно заработать" },
+  { slug: "rabota-kurerom-dohod", title: "Работа курьером сервиса доставки: сколько можно заработать" },
   { slug: "vidy-sotrudnichestva-kurer", title: "Виды сотрудничества курьера с парком" },
   { slug: "vidy-dostavki-peshiy-avto-gruzovoy", title: "Виды доставки: пеший, авто, мото и грузовой" },
-  { slug: "smenit-taksopark-yandex", title: "Как сменить таксопарк в сервисе такси" },
-  { slug: "komissiya-parka-i-yandex-taxi", title: "Комиссия парка и комиссия сервиса такси" },
+  { slug: "smenit-taksopark", title: "Как сменить таксопарк в сервисе такси" },
+  { slug: "komissiya-parka-i-servisa-taxi", title: "Комиссия парка и комиссия сервиса такси" },
   { slug: "parkovyj-samozanyatyj", title: "Парковый самозанятый в сервисе такси" },
   { slug: "parkovyj-ip-momentalnyj-vyvod", title: "Парковый ИП и моментальный вывод" },
   { slug: "tip-zanyatosti-ne-podtverzhden", title: "«Тип занятости не подтверждён» в сервисе такси" },
-  { slug: "klassifikator-avto-yandex-taxi", title: "Классификатор авто сервиса такси" },
-  { slug: "dokumenty-dlya-voditelya-yandex", title: "Какие документы нужны водителю сервиса такси" },
+  { slug: "klassifikator-avto-servisa-taxi", title: "Классификатор авто сервиса такси" },
+  { slug: "dokumenty-dlya-voditelya", title: "Какие документы нужны водителю сервиса такси" },
   { slug: "udalennoe-podklyuchenie-po-rossii", title: "Удалённое подключение по всей России" },
   { slug: "spravka-2ndfl-voditel-taxi", title: "Справка 2‑НДФЛ водителю такси" },
   { slug: "bankrotstvo-i-rabota-v-taxi", title: "Работа в сервисе такси при банкротстве" },
   { slug: "proverit-avto-v-fgis", title: "Проверка авто в ФГИС Такси" },
   { slug: "pervyj-vyhod-na-liniyu", title: "Первый выход на линию после подключения" },
-  { slug: "motokurer-yandex-dostavka", title: "Мотокурьер сервиса доставки" },
+  { slug: "motokurer-servisa-dostavki", title: "Мотокурьер сервиса доставки" },
   { slug: "kak-vybrat-taksopark", title: "Как выбрать таксопарк" },
 ];
 

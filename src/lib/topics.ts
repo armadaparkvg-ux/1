@@ -34,26 +34,26 @@ export const TOPIC_META: Record<
 };
 
 const SLUG_TOPIC: Record<string, ContentTopic> = {
-  "kak-podklyuchitsya-k-yandex-taxi": "taxi",
+  "kak-podklyuchitsya-k-servisu-taxi": "taxi",
   "samozanyatyj-ip-trudovoj": "labor",
   "licenziya-fgis-cheklist": "docs",
   "limit-npd-2-4-mln": "labor",
-  "rabota-kurerom-yandex-dohod": "delivery",
+  "rabota-kurerom-dohod": "delivery",
   "vidy-sotrudnichestva-kurer": "delivery",
   "vidy-dostavki-peshiy-avto-gruzovoy": "delivery",
-  "smenit-taksopark-yandex": "taxi",
-  "komissiya-parka-i-yandex-taxi": "taxi",
+  "smenit-taksopark": "taxi",
+  "komissiya-parka-i-servisa-taxi": "taxi",
   "parkovyj-samozanyatyj": "taxi",
   "parkovyj-ip-momentalnyj-vyvod": "taxi",
   "tip-zanyatosti-ne-podtverzhden": "labor",
-  "klassifikator-avto-yandex-taxi": "taxi",
-  "dokumenty-dlya-voditelya-yandex": "taxi",
+  "klassifikator-avto-servisa-taxi": "taxi",
+  "dokumenty-dlya-voditelya": "taxi",
   "udalennoe-podklyuchenie-po-rossii": "park",
   "spravka-2ndfl-voditel-taxi": "labor",
   "bankrotstvo-i-rabota-v-taxi": "labor",
   "proverit-avto-v-fgis": "docs",
   "pervyj-vyhod-na-liniyu": "taxi",
-  "motokurer-yandex-dostavka": "delivery",
+  "motokurer-servisa-dostavki": "delivery",
   "kak-vybrat-taksopark": "park",
 };
 
@@ -96,44 +96,44 @@ export function getRelatedArticles(slug: string, limit = 4): Article[] {
 
 /** Сироты кластера «подключение» — в «Читайте также» соседних статей. */
 const PINNED_RELATED: Record<string, string[]> = {
-  "smenit-taksopark-yandex": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+  "smenit-taksopark": [
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
     "pervyj-vyhod-na-liniyu",
   ],
   "udalennoe-podklyuchenie-po-rossii": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
     "pervyj-vyhod-na-liniyu",
   ],
   "kak-vybrat-taksopark": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
   ],
   "parkovyj-samozanyatyj": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
   ],
-  "komissiya-parka-i-yandex-taxi": ["kak-podklyuchitsya-k-yandex-taxi"],
-  "klassifikator-avto-yandex-taxi": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+  "komissiya-parka-i-servisa-taxi": ["kak-podklyuchitsya-k-servisu-taxi"],
+  "klassifikator-avto-servisa-taxi": [
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
   ],
   "samozanyatyj-ip-trudovoj": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
   ],
   "tip-zanyatosti-ne-podtverzhden": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
   ],
-  "dokumenty-dlya-voditelya-yandex": [
-    "kak-podklyuchitsya-k-yandex-taxi",
+  "dokumenty-dlya-voditelya": [
+    "kak-podklyuchitsya-k-servisu-taxi",
     "pervyj-vyhod-na-liniyu",
   ],
   "pervyj-vyhod-na-liniyu": [
-    "kak-podklyuchitsya-k-yandex-taxi",
-    "dokumenty-dlya-voditelya-yandex",
+    "kak-podklyuchitsya-k-servisu-taxi",
+    "dokumenty-dlya-voditelya",
   ],
 };
 
