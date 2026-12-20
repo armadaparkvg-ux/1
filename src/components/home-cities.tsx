@@ -22,7 +22,7 @@ export function HomeCities() {
           </h2>
           <p className="mt-3 text-sm text-muted-foreground sm:text-base">
             Офиса нет — документы онлайн. Отдельные страницы помогают найти парк
-            по городу в поиске Яндекса.
+            по городу в поиске.
           </p>
         </div>
         <ul className="mt-6 flex flex-wrap gap-2">

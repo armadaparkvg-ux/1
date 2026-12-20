@@ -10,7 +10,7 @@ import { breadcrumbJsonLd, graphJsonLd, webpageJsonLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo-meta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Подключение к Яндекс Такси по городам России",
+  title: "Подключение к сервису такси по городам России",
   description:
     "Таксопарк «Армада» подключает водителей и курьеров удалённо: Москва, Санкт-Петербург, Краснодар, Казань, Екатеринбург и другие города. Комиссия от 1,9%.",
   path: "/goroda/",
@@ -25,14 +25,14 @@ export default function CitiesIndexPage() {
   const jsonLd = graphJsonLd([
     webpageJsonLd({
       path: "/goroda/",
-      name: "Подключение к Яндекс Такси по городам России",
+      name: "Подключение к сервису такси по городам России",
       description:
         "Список городов, где таксопарк «Армада» подключает водителей и курьеров удалённо.",
     }),
     breadcrumbJsonLd(crumbs),
     {
       "@type": "ItemList",
-      name: "Города подключения к Яндекс Такси",
+      name: "Города подключения к сервису такси",
       itemListElement: CITIES.map((city, i) => ({
         "@type": "ListItem",
         position: i + 1,
@@ -58,12 +58,12 @@ export default function CitiesIndexPage() {
             <Breadcrumbs items={crumbs} />
           </div>
           <h1 className="mt-6 font-display text-3xl font-semibold text-foreground sm:text-4xl">
-            Подключение к Яндекс Такси по городам
+            Подключение к сервису такси по городам
           </h1>
           <p className="mt-4 text-muted-foreground">
             Офиса нет — оформляем удалённо по всей России. Выберите город, чтобы
             увидеть условия подключения именно для вашего региона: такси,
-            трудовой договор и Яндекс Доставка.
+            трудовой договор и сервис доставки.
           </p>
         </div>
       </div>

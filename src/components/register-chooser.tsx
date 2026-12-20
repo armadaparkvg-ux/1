@@ -62,13 +62,13 @@ const DIRECTIONS = [
   {
     id: "taxi" as const,
     title: "Такси",
-    hint: "Яндекс Такси · авторегистрация или трудовой",
+    hint: "Сервис такси · авторегистрация или трудовой",
     icon: Car,
   },
   {
     id: "delivery" as const,
     title: "Доставка",
-    hint: "Курьер Яндекс Доставка · 4 тарифа",
+    hint: "Курьер сервиса доставки · 4 тарифа",
     icon: Package,
   },
 ] as const;
@@ -483,7 +483,7 @@ function RegisterQuizSheet({
                     {direction === "taxi"
                       ? taxiResult?.hint
                       : deliveryResult?.hint}
-                    . Дальше откроется форма авторегистрации Яндекс Fleet.
+                    . Дальше откроется форма авторегистрации.
                   </p>
                   {registerHref ? (
                     <Button asChild shine size="lg" className="mt-5 w-full">

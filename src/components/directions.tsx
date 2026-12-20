@@ -9,10 +9,10 @@ import { trackGoal } from "@/lib/metrika";
 const DIRECTIONS = [
   {
     key: "taxi",
-    href: "/#yandex-tariffs",
+    href: "/#taxi-tariffs",
     icon: Car,
     stepLabel: "Такси",
-    title: "Яндекс Такси",
+    title: "Сервис такси",
     text: "Пассажирские заказы: от Эконома и Комфорта до Бизнеса, Ultima, Premier и Элит. Дальше — класс авто и оформление в парке.",
     cta: "Смотреть классы такси",
     accent: "accent" as const,
@@ -23,7 +23,7 @@ const DIRECTIONS = [
     href: "/courier/",
     icon: Package,
     stepLabel: "Доставка",
-    title: "Яндекс Доставка",
+    title: "Сервис доставки",
     text: "Пеший, авто, мото и грузовой курьер. Авторегистрация и поддержка парка «Армада».",
     cta: "Перейти к курьерам",
     accent: "emerald" as const,

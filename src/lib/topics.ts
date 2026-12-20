@@ -8,7 +8,7 @@ export const TOPIC_META: Record<
 > = {
   taxi: {
     title: "Такси и подключение",
-    description: "Регистрация в Яндекс Такси, комиссия парка, смена парка, документы.",
+    description: "Регистрация в сервисе такси, комиссия парка, смена парка, документы.",
     landing: "/taxi/",
   },
   labor: {
@@ -18,7 +18,7 @@ export const TOPIC_META: Record<
   },
   delivery: {
     title: "Курьеры и доставка",
-    description: "Пеший, авто, мото и грузовой курьер Яндекс Доставки.",
+    description: "Пеший, авто, мото и грузовой курьер сервиса доставки.",
     landing: "/delivery/",
   },
   docs: {
@@ -149,7 +149,7 @@ export const SERVICE_LINKS: Record<
   { href: string; label: string }[]
 > = {
   taxi: [
-    { href: "/taxi/", label: "Подключение к Яндекс Такси" },
+    { href: "/taxi/", label: "Подключение к сервису такси" },
     { href: "/trudovoj-dogovor/", label: "Трудовой договор" },
     { href: "/goroda/", label: "По городам" },
   ],
@@ -159,7 +159,7 @@ export const SERVICE_LINKS: Record<
     { href: "/faq/", label: "Частые вопросы" },
   ],
   delivery: [
-    { href: "/delivery/", label: "Курьер Яндекс Доставка" },
+    { href: "/delivery/", label: "Курьер сервиса доставки" },
     { href: "/taxi/", label: "Такси" },
     { href: "/goroda/", label: "По городам" },
   ],

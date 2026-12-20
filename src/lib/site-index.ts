@@ -27,7 +27,7 @@ export const SITE_INTENTS: SiteIntent[] = [
     id: "taxi",
     label: "Подключиться к такси",
     href: "/taxi/",
-    query: "подключиться к яндекс такси",
+    query: "подключиться к сервису такси",
   },
   {
     id: "labor",
@@ -45,7 +45,7 @@ export const SITE_INTENTS: SiteIntent[] = [
     id: "delivery",
     label: "Доставка",
     href: "/delivery/",
-    query: "яндекс доставка курьер",
+    query: "сервис доставки курьер",
   },
   {
     id: "city",
@@ -59,7 +59,7 @@ const PAGES: SiteEntry[] = [
   {
     id: "page-taxi",
     kind: "page",
-    title: "Подключение к Яндекс Такси",
+    title: "Подключение к сервису такси",
     href: "/taxi/",
     keywords: [
       "такси",
@@ -68,7 +68,6 @@ const PAGES: SiteEntry[] = [
       "самозанятый",
       "ип",
       "1,9",
-      "яндекс про",
     ],
     snippet:
       "Самозанятый или ИП от 1,9%, трудовой договор на отдельной странице. Активация обычно 10–15 минут, удалённо по России.",
@@ -95,7 +94,7 @@ const PAGES: SiteEntry[] = [
   {
     id: "page-delivery",
     kind: "page",
-    title: "Курьер Яндекс Доставка",
+    title: "Курьер сервиса доставки",
     href: "/delivery/",
     keywords: ["доставка", "курьер", "пеший", "мото", "грузовой", "автокурьер"],
     snippet:
@@ -127,7 +126,7 @@ const PAGES: SiteEntry[] = [
     href: "/o-parke/",
     keywords: ["о парке", "армада", "история", "водители"],
     snippet:
-      "Таксопарк подключает к Яндекс Такси и Доставке удалённо. Машины не сдаём, офиса приёма нет, поддержка 8:00–21:00 Мск.",
+      "Таксопарк подключает к сервису такси и Доставке удалённо. Машины не сдаём, офиса приёма нет, поддержка 8:00–21:00 Мск.",
   },
   {
     id: "page-faq",
@@ -183,26 +182,26 @@ const CITIES_SLIM: { slug: string; name: string; region: string }[] = [
 ];
 
 const ARTICLES_SLIM: { slug: string; title: string }[] = [
-  { slug: "kak-podklyuchitsya-k-yandex-taxi", title: "Как подключиться к Яндекс Такси в 2026 году" },
+  { slug: "kak-podklyuchitsya-k-yandex-taxi", title: "Как подключиться к сервису такси в 2026 году" },
   { slug: "samozanyatyj-ip-trudovoj", title: "Самозанятый, ИП или трудовой договор — что выбрать" },
   { slug: "licenziya-fgis-cheklist", title: "Оформить лицензию такси ФГИС: чеклист документов" },
   { slug: "limit-npd-2-4-mln", title: "Лимит самозанятого 2,4 млн: что делать водителю" },
-  { slug: "rabota-kurerom-yandex-dohod", title: "Работа курьером Яндекс Доставка: сколько можно заработать" },
+  { slug: "rabota-kurerom-yandex-dohod", title: "Работа курьером сервиса доставки: сколько можно заработать" },
   { slug: "vidy-sotrudnichestva-kurer", title: "Виды сотрудничества курьера с парком" },
   { slug: "vidy-dostavki-peshiy-avto-gruzovoy", title: "Виды доставки: пеший, авто, мото и грузовой" },
-  { slug: "smenit-taksopark-yandex", title: "Как сменить таксопарк в Яндекс Такси" },
-  { slug: "komissiya-parka-i-yandex-taxi", title: "Комиссия парка и комиссия Яндекс Такси" },
-  { slug: "parkovyj-samozanyatyj", title: "Парковый самозанятый в Яндекс Такси" },
+  { slug: "smenit-taksopark-yandex", title: "Как сменить таксопарк в сервисе такси" },
+  { slug: "komissiya-parka-i-yandex-taxi", title: "Комиссия парка и комиссия сервиса такси" },
+  { slug: "parkovyj-samozanyatyj", title: "Парковый самозанятый в сервисе такси" },
   { slug: "parkovyj-ip-momentalnyj-vyvod", title: "Парковый ИП и моментальный вывод" },
-  { slug: "tip-zanyatosti-ne-podtverzhden", title: "«Тип занятости не подтверждён» в Яндекс Такси" },
-  { slug: "klassifikator-avto-yandex-taxi", title: "Классификатор авто Яндекс Такси" },
-  { slug: "dokumenty-dlya-voditelya-yandex", title: "Какие документы нужны водителю Яндекс Такси" },
+  { slug: "tip-zanyatosti-ne-podtverzhden", title: "«Тип занятости не подтверждён» в сервисе такси" },
+  { slug: "klassifikator-avto-yandex-taxi", title: "Классификатор авто сервиса такси" },
+  { slug: "dokumenty-dlya-voditelya-yandex", title: "Какие документы нужны водителю сервиса такси" },
   { slug: "udalennoe-podklyuchenie-po-rossii", title: "Удалённое подключение по всей России" },
   { slug: "spravka-2ndfl-voditel-taxi", title: "Справка 2‑НДФЛ водителю такси" },
-  { slug: "bankrotstvo-i-rabota-v-taxi", title: "Работа в Яндекс Такси при банкротстве" },
+  { slug: "bankrotstvo-i-rabota-v-taxi", title: "Работа в сервисе такси при банкротстве" },
   { slug: "proverit-avto-v-fgis", title: "Проверка авто в ФГИС Такси" },
   { slug: "pervyj-vyhod-na-liniyu", title: "Первый выход на линию после подключения" },
-  { slug: "motokurer-yandex-dostavka", title: "Мотокурьер Яндекс Доставка" },
+  { slug: "motokurer-yandex-dostavka", title: "Мотокурьер сервиса доставки" },
   { slug: "kak-vybrat-taksopark", title: "Как выбрать таксопарк" },
 ];
 
@@ -210,7 +209,7 @@ function cityEntries(): SiteEntry[] {
   return CITIES_SLIM.map((city) => ({
     id: `city-${city.slug}`,
     kind: "city" as const,
-    title: `Яндекс Такси в городе ${city.name}`,
+    title: `Сервис такси в городе ${city.name}`,
     href: `/goroda/${city.slug}/`,
     keywords: [city.name.toLowerCase(), city.region.toLowerCase(), "город"],
     snippet:

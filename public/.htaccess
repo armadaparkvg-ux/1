@@ -23,6 +23,9 @@ DirectoryIndex index.html
   RewriteRule ^osgop/?$ /taxi/ [R=301,L]
   RewriteRule ^blog/osgop-dlya-taxi-chto-eto/?$ /blog/ [R=301,L]
 
+  # Служебные материалы Директа и архив оферты с обозначениями сервиса
+  RewriteRule ^docs(/.*)?$ - [F,L]
+
   # Keep real files/folders
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d

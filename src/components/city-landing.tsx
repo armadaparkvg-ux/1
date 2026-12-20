@@ -17,7 +17,7 @@ export function CityLanding({ city }: { city: CityPage }) {
   const crumbs = [
     { name: "Главная", href: "/" },
     { name: "Города", href: "/goroda/" },
-    { name: `Подключение к Яндекс Такси ${city.inCity}` },
+    { name: `Подключение к сервису такси ${city.inCity}` },
   ];
   const neighbors = getCityNeighbors(city.slug);
   const jsonLd = graphJsonLd([
@@ -164,7 +164,7 @@ export function CityLanding({ city }: { city: CityPage }) {
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
             Самозанятый и ИП — от 1,9%. По трудовому договору две схемы: 3% +
             300 ₽ в день или 5% + 100 ₽ в день.
-            Комиссия Яндекс Такси начисляется отдельно.
+            Комиссия сервиса такси начисляется отдельно.
           </p>
         </div>
       </section>

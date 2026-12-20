@@ -8,9 +8,9 @@ import { breadcrumbJsonLd, graphJsonLd, webpageJsonLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo-meta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Частые вопросы (FAQ) — подключение к Яндекс Такси",
+  title: "Частые вопросы (FAQ) — подключение к сервису такси",
   description:
-    "Ответы таксопарка «Армада»: самозанятый, ИП, трудовой договор, ФГИС, курьеры Яндекс Доставка, сроки активации и документы.",
+    "Ответы таксопарка «Армада»: самозанятый, ИП, трудовой договор, ФГИС, курьеры сервиса доставки, сроки активации и документы.",
   path: "/faq/",
 });
 
@@ -22,7 +22,7 @@ const crumbs = [
 const jsonLd = graphJsonLd([
   webpageJsonLd({
     path: "/faq/",
-    name: "Частые вопросы (FAQ) — подключение к Яндекс Такси",
+    name: "Частые вопросы (FAQ) — подключение к сервису такси",
     description:
       "Ответы таксопарка «Армада»: самозанятый, ИП, трудовой договор, ФГИС и доставка.",
   }),
@@ -52,7 +52,7 @@ export default function FaqPage() {
             id="faq-heading"
             className="mt-3 font-display text-3xl font-semibold tracking-tight text-foreground sm:text-4xl"
           >
-            Частые вопросы о подключении к Яндекс Такси
+            Частые вопросы о подключении к сервису такси
           </h1>
           <p className="mt-3 text-muted-foreground">
             Самозанятый, ИП, трудовой договор, ФГИС, доставка и оформление в

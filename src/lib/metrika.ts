@@ -134,7 +134,7 @@ function formatFromType(type: string): "smz" | "ip" | "labor" {
   return "smz";
 }
 
-/** Клик по авторегистрации Яндекс Fleet */
+/** Клик по авторегистрации */
 export function trackFleetRegistration(params: FleetTrackParams): void {
   const payload = {
     channel: params.channel,

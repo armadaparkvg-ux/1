@@ -72,11 +72,11 @@ export function TaxiLanding() {
   return (
     <div>
       <DestinationHero
-        eyebrow="Яндекс Такси · парк «Армада»"
-        title="Подключение к Яндекс Такси"
+        eyebrow="сервис такси · парк «Армада»"
+        title="Подключение к сервису такси"
         description="Комиссия от 1,9%. Самозанятый, ИП или трудовой договор. Активация 10–15 минут, удалённо по всей России."
         image="/images/taxi-premium-hero.webp"
-        imageAlt="Автомобиль для работы в Яндекс Такси на вечерней городской улице"
+        imageAlt="Автомобиль для работы в сервисе такси на вечерней городской улице"
         primaryLabel="Зарегистрироваться — выбрать формат"
         secondaryHref="#formats"
         secondaryLabel="Форматы на странице"
@@ -187,7 +187,7 @@ export function TaxiLanding() {
               id="taxi-class-heading"
               eyebrow="Шаг 2 · Класс авто"
               title="На каких тарифах можно работать"
-              description="Проверьте автомобиль в официальном классификаторе Яндекса — открывается в новой вкладке."
+              description="Проверьте автомобиль в официальном классификаторе сервиса — открывается в новой вкладке."
             />
           </FadeIn>
           <Stagger className="mt-8 sm:mt-12 grid gap-5 md:grid-cols-3" stagger={0.08}>
