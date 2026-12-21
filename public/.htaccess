@@ -1,6 +1,7 @@
 # Apache config for Reg.ru / shared hosting (public_html)
 Options -Indexes
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 
 # IMPORTANT:
 # Do NOT force HTTPS here on Reg.ru.

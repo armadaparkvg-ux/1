@@ -83,14 +83,27 @@ export function DualPathActions({
 
       {iframeSrc ? (
         showForm ? (
-          <div className="overflow-hidden rounded-xl border border-border bg-background/40">
+          <div className="overflow-x-auto rounded-xl border border-border bg-background/40">
             <iframe
               title={iframeTitle}
               sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
               src={iframeSrc}
-              className="h-[420px] w-full max-w-full sm:h-[500px]"
+              className="h-[520px] w-full min-w-[320px] max-w-full sm:h-[560px]"
               loading="lazy"
             />
+            {goHref ? (
+              <p className="px-3 py-2 text-center text-xs text-muted-foreground">
+                Если поля не помещаются,{" "}
+                <a
+                  href={goHref}
+                  className="font-semibold text-accent underline-offset-4 hover:underline"
+                  onClick={() => track("link")}
+                >
+                  откройте форму отдельно
+                </a>
+                .
+              </p>
+            ) : null}
           </div>
         ) : (
           <Button
