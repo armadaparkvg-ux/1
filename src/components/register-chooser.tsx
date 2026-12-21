@@ -68,7 +68,7 @@ const DIRECTIONS = [
   {
     id: "delivery" as const,
     title: "Доставка",
-    hint: "Курьер Яндекс Доставка · 4 тарифа",
+    hint: "Курьер сервиса доставки · 4 тарифа",
     icon: Package,
   },
 ] as const;

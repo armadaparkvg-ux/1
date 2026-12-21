@@ -1,6 +1,7 @@
 # Apache config for Reg.ru / shared hosting (public_html)
 Options -Indexes
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 
 # IMPORTANT:
 # Do NOT force HTTPS here on Reg.ru.
@@ -19,9 +20,21 @@ DirectoryIndex index.html
   # Indexed 404: former PSMZ landing
   RewriteRule ^yandex-taxi-psmz/?$ /blog/parkovyj-samozanyatyj/ [R=301,L]
 
+  # Старые адреса статей без прежних обозначений в slug
+  RewriteRule ^blog/kak-podklyuchitsya-k-yandex-taxi/?$ /blog/kak-podklyuchitsya-k-servisu-taxi/ [R=301,L]
+  RewriteRule ^blog/dokumenty-dlya-voditelya-yandex/?$ /blog/dokumenty-dlya-voditelya/ [R=301,L]
+  RewriteRule ^blog/klassifikator-avto-yandex-taxi/?$ /blog/klassifikator-avto-servisa-taxi/ [R=301,L]
+  RewriteRule ^blog/komissiya-parka-i-yandex-taxi/?$ /blog/komissiya-parka-i-servisa-taxi/ [R=301,L]
+  RewriteRule ^blog/motokurer-yandex-dostavka/?$ /blog/motokurer-servisa-dostavki/ [R=301,L]
+  RewriteRule ^blog/rabota-kurerom-yandex-dohod/?$ /blog/rabota-kurerom-dohod/ [R=301,L]
+  RewriteRule ^blog/smenit-taksopark-yandex/?$ /blog/smenit-taksopark/ [R=301,L]
+
   # Услуга ОСГОП снята — не оставляем битые URL
   RewriteRule ^osgop/?$ /taxi/ [R=301,L]
   RewriteRule ^blog/osgop-dlya-taxi-chto-eto/?$ /blog/ [R=301,L]
+
+  # Служебные материалы Директа и архив оферты с обозначениями сервиса
+  RewriteRule ^docs(/.*)?$ - [F,L]
 
   # Keep real files/folders
   RewriteCond %{REQUEST_FILENAME} -f [OR]

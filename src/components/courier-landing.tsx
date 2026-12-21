@@ -35,7 +35,7 @@ const ICONS = {
 
 const RELATED_ARTICLES = [
   {
-    href: "/blog/rabota-kurerom-yandex-dohod/",
+    href: "/blog/rabota-kurerom-dohod/",
     title: "Работа курьером и доходы",
   },
   {
@@ -43,7 +43,7 @@ const RELATED_ARTICLES = [
     title: "Пеший, авто и грузовой",
   },
   {
-    href: "/blog/motokurer-yandex-dostavka/",
+    href: "/blog/motokurer-servisa-dostavki/",
     title: "Мотокурьер: кому подходит",
   },
   {
@@ -132,10 +132,10 @@ export function CourierLanding() {
 
         <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-2 sm:px-6 sm:pb-16 lg:px-8">
           <p className="text-sm font-medium uppercase tracking-wide text-emerald-glow">
-            Яндекс Доставка · парк «Армада»
+            сервис доставки · парк «Армада»
           </p>
           <h1 className="mt-3 max-w-3xl font-display text-3xl font-semibold tracking-tight text-foreground text-balance sm:text-4xl lg:text-5xl">
-            Подключение курьеров к Яндекс Доставке
+            Подключение курьеров к сервису доставки
           </h1>
           <p className="mt-4 max-w-2xl text-base text-muted-foreground sm:text-lg">
             Пеший, авто, мото или грузовой. Активация 10–15 минут, удалённо по
@@ -187,7 +187,7 @@ export function CourierLanding() {
               id="courier-benefits"
               eyebrow="Почему через Армаду"
               title="Выгоды паркового самозанятого"
-              description="По официальной базе знаний Яндекс Про: приоритет, официальный доход и выплаты через парк."
+              description="По официальной базе знаний приложение заказов: приоритет, официальный доход и выплаты через парк."
             />
           </FadeIn>
           <Stagger
@@ -322,7 +322,7 @@ export function CourierLanding() {
               <ContactButtons showLabels size="lg" />
             </div>
             <p className="mt-8 text-xs text-muted-foreground">
-              Справка Яндекс Про:{" "}
+              Справка приложение заказов:{" "}
               <Link
                 href={COURIER_KB.hub}
                 target="_blank"
@@ -343,7 +343,7 @@ export function CourierLanding() {
             </p>
             <p className="mt-6">
               <Link href="/taxi/" className="text-sm text-accent hover:underline">
-                ← К подключению в Яндекс Такси
+                ← К подключению в сервисе такси
               </Link>
             </p>
           </FadeIn>

@@ -16,7 +16,7 @@ export function Footer() {
               {SITE.name}
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              {SITE.fullName} — подключение водителей к Яндекс Такси: самозанятый,
+              {SITE.fullName} — подключение водителей к сервису такси: самозанятый,
               ИП и трудовой договор. Работаем удалённо, {CONTACTS.hours}.
             </p>
             <p className="mt-3 text-xs text-muted-foreground/80">{SITE.domain}</p>
@@ -84,7 +84,7 @@ export function Footer() {
 
         <div className="divider-glow mt-8" />
         <p className="mt-6 text-center text-xs text-muted-foreground">
-          © {year} {SITE.fullName}. Подключение к Яндекс Такси. Все права
+          © {year} {SITE.fullName}. Подключение к сервису такси. Все права
           защищены.
         </p>
       </div>

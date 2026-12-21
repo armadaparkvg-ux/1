@@ -18,6 +18,7 @@ const HASH_REDIRECTS: Record<string, string> = {
   "#apply": "/taxi/#formats",
   "#reviews": "/#max-channel",
   "#yandex-tariffs": "/taxi/#step-class",
+  "#taxi-tariffs": "/taxi/#step-class",
   "#how-it-works": "/#directions",
 };
 

@@ -101,7 +101,7 @@ JSON-LD **pretty-print** (`JSON.stringify(data, null, 2)`) в `JsonLd`. Id: `jso
 
 ## Блог (D)
 
-- Сироты в «Читайте также» через `PINNED_RELATED` в `topics.ts`: `kak-podklyuchitsya-k-yandex-taxi` (≥6–8 входящих), `dokumenty-dlya-voditelya-yandex`, `pervyj-vyhod-na-liniyu`.
+- Сироты в «Читайте также» через `PINNED_RELATED` в `topics.ts`: `kak-podklyuchitsya-k-servisu-taxi` (≥6–8 входящих), `dokumenty-dlya-voditelya`, `pervyj-vyhod-na-liniyu`.
 - Контекстные ссылки в абзацах: `RichText` + `[анкор](/blog/slug/)`. 2–4 на статью, не «здесь».
 - Description каждой статьи **150–160** символов.
 - Листинг `/blog/`: заголовки карточек — **H3**.

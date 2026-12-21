@@ -62,7 +62,7 @@ export default function OfferPage() {
   const blocks = paragraphs(OFFER_TEXT);
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-8 pt-24 sm:pb-12 sm:pt-28 sm:px-6 lg:px-8">
+    <div className="mx-auto max-w-3xl px-4 pb-[calc(5.5rem+env(safe-area-inset-bottom))] pt-24 sm:px-6 sm:pb-12 sm:pt-28 lg:px-8">
       <p className="text-sm font-medium uppercase tracking-wide text-accent">
         Документ · ст. 435, 437 ГК РФ
       </p>
@@ -77,7 +77,7 @@ export default function OfferPage() {
       <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-border bg-surface-elevated/50 p-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-muted-foreground">
           Полный текст оферты размещён в публичном доступе на этом сайте.
-          Юридически значимый оригинал — PDF-файл.
+          PDF на этой странице совпадает с текстом ниже.
         </p>
         <Button asChild shine size="lg" className="shrink-0">
           <a href={OFFER_PDF_HREF} download target="_blank" rel="noopener noreferrer">
@@ -91,7 +91,7 @@ export default function OfferPage() {
         <iframe
           title={OFFER_TITLE}
           src={`${OFFER_PDF_HREF}#view=FitH`}
-          className="h-[70vh] w-full min-h-[420px]"
+          className="h-[52vh] min-h-[320px] w-full sm:h-[70vh] sm:min-h-[420px]"
         />
       </div>
 
@@ -108,7 +108,7 @@ export default function OfferPage() {
           https://park-armada.ru{OFFER_PDF_HREF}
         </a>
         . Первоначальное размещение также доступно в системе EDGVR (ссылка в тексте
-        оферты). При расхождении приоритет у PDF-файла.
+        оферты).
       </p>
 
       <article

@@ -1,13 +1,13 @@
 Архив для загрузки на хостинг Reg.ru
 ====================================
 
-Актуальный релиз: hosting-v73 (07.10.2026)
+Актуальный релиз: hosting-v74 (20.12.2026)
 
 Скачать:
-https://github.com/armadaparkvg-ux/1/raw/cursor/client-route-1d2d/hosting-upload/park-armada-hosting-v73.zip
+https://github.com/armadaparkvg-ux/1/raw/cursor/trademark-complaint-latest-1d2d/hosting-upload/park-armada-hosting-v74.zip
 
 Всегда свежая копия того же архива:
-https://github.com/armadaparkvg-ux/1/raw/cursor/client-route-1d2d/hosting-upload/park-armada-hosting-latest.zip
+https://github.com/armadaparkvg-ux/1/raw/cursor/trademark-complaint-latest-1d2d/hosting-upload/park-armada-hosting-latest.zip
 
 Куда заливать:
   Reg.ru server54 → /www/park-armada.ru/
@@ -24,3 +24,5 @@ index.html должен оказаться в корне этой папки.
 Услуги ОСГОП на сайте нет. Старые URL:
   /osgop/ → 301 на /taxi/
   /blog/osgop-dlya-taxi-chto-eto/ → 301 на /blog/
+  /yandex-taxi-psmz/ → 301 на /blog/parkovyj-samozanyatyj/
+  старые адреса статей со slug yandex → 301 на новые адреса
